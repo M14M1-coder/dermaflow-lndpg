@@ -2,13 +2,15 @@ import { Button } from '@/components/ui/button';
 import {
   CheckCircle2,
   PlayCircle,
-  ClipboardList,
-  Compass,
-  Sparkles,
-  TrendingUp,
-  User,
 } from 'lucide-react';
 import Image from 'next/image';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -18,18 +20,33 @@ const checklistItems = [
   'Seguir dicas aleatórias da internet.',
 ];
 
-const features = [
-  { icon: ClipboardList, text: 'Rotinas personalizadas' },
-  { icon: Compass, text: 'Aba Explorar' },
-  { icon: Sparkles, text: 'Recomendações de produtos custo-benefício' },
-  { icon: TrendingUp, text: 'Monitoramento do progresso' },
-  { icon: User, text: 'Personalização do perfil' },
+const carouselImages = [
+  'https://i.imgur.com/5epnw9Q.png',
+  'https://i.imgur.com/8FWGm6Y.png',
+  'https://i.imgur.com/F0pz3Uu.png',
+  'https://i.imgur.com/11gYP3E.png',
+  'https://i.imgur.com/hDw77Vz.png',
+  'https://i.imgur.com/jzjcV9v.png',
+  'https://i.imgur.com/tXwZdcq.png',
+  'https://i.imgur.com/fyVhucP.png',
+  'https://i.imgur.com/ejfaO99.png',
+  'https://i.imgur.com/5zOwa4N.png',
+  'https://i.imgur.com/lZbGjWO.png',
+  'https://i.imgur.com/n6ejq1U.png',
+  'https://i.imgur.com/BvKPvDB.png',
+  'https://i.imgur.com/bca7lAz.png',
+  'https://i.imgur.com/FuBLEtD.png',
+  'https://i.imgur.com/zpMfs7J.png',
+  'https://i.imgur.com/rFNc6nY.png',
+  'https://i.imgur.com/IPdIyxH.png',
+  'https://i.imgur.com/djxhXmF.png',
+  'https://i.imgur.com/hxWv7V5.png',
 ];
 
 const scientificResults = [
-    { value: '+42%', text: 'de redução de acne' },
-    { value: '+37%', text: 'de aumento da hidratação natural' },
-    { value: '+29%', text: 'de diminuição de oleosidade excessiva' },
+  { value: '+42%', text: 'de redução de acne' },
+  { value: '+37%', text: 'de aumento da hidratação natural' },
+  { value: '+29%', text: 'de diminuição de oleosidade excessiva' },
 ];
 
 export default function Home() {
@@ -122,20 +139,31 @@ export default function Home() {
               <h4 className="mb-8 text-2xl font-bold text-foreground">
                 Ferramentas disponibilizadas para você
               </h4>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
-                {features.map((feature, index) => (
-                  <div
-                    key={index}
-                    className="flex flex-col items-center space-y-3"
-                  >
-                    <feature.icon
-                      className="h-8 w-8"
-                      style={{ color: '#6EE7B7' }}
-                    />
-                    <p className="text-sm text-foreground/90">{feature.text}</p>
-                  </div>
-                ))}
-              </div>
+              <Carousel
+                className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto"
+                opts={{
+                  align: 'start',
+                  loop: true,
+                }}
+              >
+                <CarouselContent>
+                  {carouselImages.map((src, index) => (
+                    <CarouselItem key={index}>
+                      <div className="p-1">
+                        <Image
+                          src={src}
+                          alt={`Ferramenta DermaFlow ${index + 1}`}
+                          width={500}
+                          height={1083}
+                          className="rounded-lg shadow-lg"
+                        />
+                      </div>
+                    </CarouselItem>
+                  ))}
+                </CarouselContent>
+                <CarouselPrevious className="text-primary-foreground" />
+                <CarouselNext className="text-primary-foreground" />
+              </Carousel>
             </div>
           </div>
         </div>
@@ -143,14 +171,14 @@ export default function Home() {
 
       <div className="my-8">
         <Button
-            size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
-          >
-            Quero o DermaFlow
-            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-              →
-            </span>
-          </Button>
+          size="lg"
+          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+        >
+          Quero o DermaFlow
+          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+            →
+          </span>
+        </Button>
       </div>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16">
@@ -169,13 +197,14 @@ export default function Home() {
             {scientificResults.map((result, index) => (
               <div key={index} className="text-2xl font-bold">
                 <span style={{ color: '#34D399' }}>{result.value}</span>
-                <span className="ml-2 text-foreground/90 text-xl font-normal">{result.text}</span>
+                <span className="ml-2 text-foreground/90 text-xl font-normal">
+                  {result.text}
+                </span>
               </div>
             ))}
           </div>
         </div>
       </section>
-
     </main>
   );
 }
