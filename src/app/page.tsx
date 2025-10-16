@@ -141,6 +141,18 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="my-8">
+        <Button
+            size="lg"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+          >
+            Quero o DermaFlow
+            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </Button>
+      </div>
+
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16">
         <div className="w-full max-w-3xl rounded-xl bg-card p-8">
           <h2
