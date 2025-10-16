@@ -1,5 +1,13 @@
 import { Button } from '@/components/ui/button';
-import { CheckCircle2, PlayCircle } from 'lucide-react';
+import {
+  CheckCircle2,
+  PlayCircle,
+  ClipboardList,
+  Compass,
+  Sparkles,
+  TrendingUp,
+  User,
+} from 'lucide-react';
 import Image from 'next/image';
 
 const checklistItems = [
@@ -8,6 +16,14 @@ const checklistItems = [
   'Usar sabonetes e ácidos sem entender o tipo de pele.',
   'Ignorar alimentação e estresse.',
   'Seguir dicas aleatórias da internet.',
+];
+
+const features = [
+  { icon: ClipboardList, text: 'Rotinas personalizadas' },
+  { icon: Compass, text: 'Aba Explorar' },
+  { icon: Sparkles, text: 'Recomendações de produtos custo-benefício' },
+  { icon: TrendingUp, text: 'Monitoramento do progresso' },
+  { icon: User, text: 'Personalização do perfil' },
 ];
 
 export default function Home() {
@@ -25,7 +41,7 @@ export default function Home() {
           <p className="mb-4 text-sm text-foreground/80 sm:text-base">
             🎥 Assista antes que saia do ar
           </p>
-          <div className="relative group aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
+          <div className="group relative aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
             <div className="flex h-full w-full items-center justify-center">
               <PlayCircle className="h-20 w-20 text-primary/50 transition-all duration-300 group-hover:scale-110 group-hover:text-primary" />
             </div>
@@ -37,16 +53,28 @@ export default function Home() {
           className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
         >
           Quero o DermaFlow
-          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span>
+          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+            →
+          </span>
         </Button>
       </div>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up pb-16">
-        <h2 className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl" style={{ textWrap: 'balance' }}>
-          Por que 99% das pessoas que têm espinhas nunca conseguem resolver de verdade?
+        <h2
+          className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
+          style={{ textWrap: 'balance' }}
+        >
+          Por que 99% das pessoas que têm espinhas nunca conseguem resolver de
+          verdade?
         </h2>
         <div className="w-full max-w-3xl">
-          <div className="relative overflow-hidden rounded-lg border-2" style={{ borderColor: '#EF4444', boxShadow: '0 4px 14px 0 rgba(239, 68, 68, 0.2)' }}>
+          <div
+            className="relative overflow-hidden rounded-lg border-2"
+            style={{
+              borderColor: '#EF4444',
+              boxShadow: '0 4px 14px 0 rgba(239, 68, 68, 0.2)',
+            }}
+          >
             <Image
               src="https://i.imgur.com/EirUiFk.jpeg"
               alt="Pessoa com acne"
@@ -58,19 +86,51 @@ export default function Home() {
           </div>
           <ul className="mt-8 space-y-4">
             {checklistItems.map((item, index) => (
-              <li key={index} className="flex items-center justify-center space-x-3 text-foreground/90">
-                <CheckCircle2 className="h-6 w-6 flex-shrink-0" style={{ color: '#6EE7B7' }} />
+              <li
+                key={index}
+                className="flex items-center justify-center space-x-3 text-foreground/90"
+              >
+                <CheckCircle2
+                  className="h-6 w-6 flex-shrink-0"
+                  style={{ color: '#6EE7B7' }}
+                />
                 <span className="text-left">{item}</span>
               </li>
             ))}
           </ul>
-          <div className="mt-12 space-y-4">
-            <h3 className="text-5xl font-black tracking-tight text-foreground">
-              DERMA FLOW
-            </h3>
-            <p className="max-w-2xl mx-auto text-foreground/80" style={{ textWrap: 'balance' }}>
-              O aplicativo que cria rotinas personalizadas, recomenda os melhores produtos para sua pele e ajuda você a conquistar resultados reais e duradouros.
-            </p>
+          <div className="mt-12 space-y-8">
+            <div className="space-y-4">
+              <h3 className="text-5xl font-black tracking-tight text-foreground">
+                DERMA FLOW
+              </h3>
+              <p
+                className="mx-auto max-w-2xl text-foreground/80"
+                style={{ textWrap: 'balance' }}
+              >
+                O aplicativo que cria rotinas personalizadas, recomenda os
+                melhores produtos para sua pele e ajuda você a conquistar
+                resultados reais e duradouros.
+              </p>
+            </div>
+            <div className="rounded-xl bg-card p-8">
+              <h4 className="mb-8 text-2xl font-bold text-foreground">
+                Ferramentas disponibilizadas para você
+              </h4>
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
+                {features.map((feature, index) => (
+                  <div
+                    key={index}
+                    className="flex flex-col items-center space-y-3"
+                  >
+                    <feature.icon
+                      className="h-8 w-8"
+                      style={{ color: '#6EE7B7' }}
+                    />
+                    <p className="text-sm text-foreground/90">{feature.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
