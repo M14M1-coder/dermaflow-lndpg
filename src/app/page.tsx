@@ -135,35 +135,41 @@ export default function Home() {
                 resultados reais e duradouros.
               </p>
             </div>
-            <div className="rounded-xl bg-card p-8">
-              <h4 className="mb-8 text-2xl font-bold text-foreground">
-                Ferramentas disponibilizadas para você
-              </h4>
-              <Carousel
-                className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto"
-                opts={{
-                  align: 'start',
-                  loop: true,
-                }}
+            <div className="space-y-4">
+              <h4
+                className="text-2xl font-bold text-center"
+                style={{ color: '#6EE7B7' }}
               >
-                <CarouselContent>
-                  {carouselImages.map((src, index) => (
-                    <CarouselItem key={index}>
-                      <div className="p-1">
-                        <Image
-                          src={src}
-                          alt={`Ferramenta DermaFlow ${index + 1}`}
-                          width={500}
-                          height={1083}
-                          className="rounded-lg shadow-lg"
-                        />
-                      </div>
-                    </CarouselItem>
-                  ))}
-                </CarouselContent>
-                <CarouselPrevious className="text-primary-foreground" />
-                <CarouselNext className="text-primary-foreground" />
-              </Carousel>
+                Mais de 20 funções inteligentes que entendem exatamente o que
+                sua pele precisa
+              </h4>
+              <div className="rounded-xl bg-card p-8">
+                <Carousel
+                  className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto"
+                  opts={{
+                    align: 'start',
+                    loop: true,
+                  }}
+                >
+                  <CarouselContent>
+                    {carouselImages.map((src, index) => (
+                      <CarouselItem key={index}>
+                        <div className="p-1">
+                          <Image
+                            src={src}
+                            alt={`Ferramenta DermaFlow ${index + 1}`}
+                            width={500}
+                            height={1083}
+                            className="rounded-lg shadow-lg"
+                          />
+                        </div>
+                      </CarouselItem>
+                    ))}
+                  </CarouselContent>
+                  <CarouselPrevious className="text-primary-foreground" />
+                  <CarouselNext className="text-primary-foreground" />
+                </Carousel>
+              </div>
             </div>
           </div>
         </div>
