@@ -1,3 +1,36 @@
+import { Button } from '@/components/ui/button';
+import { PlayCircle } from 'lucide-react';
+
 export default function Home() {
-  return <></>;
+  return (
+    <main className="flex min-h-screen flex-col items-center justify-center space-y-8 overflow-hidden p-6 text-center">
+      <div className="flex animate-fade-in-up flex-col items-center space-y-12">
+        <h1
+          className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl"
+          style={{ textWrap: 'balance' }}
+        >
+          Se olhar no espelho virou um pesadelo, você precisa ver isso agora.
+        </h1>
+
+        <div className="w-full max-w-3xl">
+          <p className="mb-4 text-sm text-foreground/80 sm:text-base">
+            🎥 Assista antes que saia do ar
+          </p>
+          <div className="relative group aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
+            <div className="flex h-full w-full items-center justify-center">
+              <PlayCircle className="h-20 w-20 text-primary/50 transition-all duration-300 group-hover:scale-110 group-hover:text-primary" />
+            </div>
+          </div>
+        </div>
+
+        <Button
+          size="lg"
+          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+        >
+          Quero o DermaFlow
+          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </Button>
+      </div>
+    </main>
+  );
 }
