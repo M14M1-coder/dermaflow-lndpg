@@ -1,6 +1,14 @@
 import { Button } from '@/components/ui/button';
-import { PlayCircle } from 'lucide-react';
+import { CheckCircle2, PlayCircle } from 'lucide-react';
 import Image from 'next/image';
+
+const checklistItems = [
+  'Acreditar que o problema está apenas na superfície.',
+  'Trocar de produto toda semana.',
+  'Usar sabonetes e ácidos sem entender o tipo de pele.',
+  'Ignorar alimentação e estresse.',
+  'Seguir dicas aleatórias da internet.',
+];
 
 export default function Home() {
   return (
@@ -33,7 +41,7 @@ export default function Home() {
         </Button>
       </div>
 
-      <section className="flex flex-col items-center space-y-8 animate-fade-in-up w-full">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
         <h2 className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl" style={{ textWrap: 'balance' }}>
           Por que 99% das pessoas que têm espinhas nunca conseguem resolver de verdade?
         </h2>
@@ -48,6 +56,14 @@ export default function Home() {
               data-ai-hint="acne skin"
             />
           </div>
+          <ul className="mt-8 space-y-4">
+            {checklistItems.map((item, index) => (
+              <li key={index} className="flex items-center justify-center space-x-3 text-foreground/90">
+                <CheckCircle2 className="h-6 w-6 flex-shrink-0" style={{ color: '#6EE7B7' }} />
+                <span className="text-left">{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </main>
