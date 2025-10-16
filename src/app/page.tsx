@@ -1,9 +1,10 @@
 import { Button } from '@/components/ui/button';
 import { PlayCircle } from 'lucide-react';
+import Image from 'next/image';
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center space-y-8 overflow-hidden p-6 text-center">
+    <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-hidden p-6 text-center">
       <div className="flex animate-fade-in-up flex-col items-center space-y-12">
         <h1
           className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl"
@@ -31,6 +32,24 @@ export default function Home() {
           <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span>
         </Button>
       </div>
+
+      <section className="flex flex-col items-center space-y-8 animate-fade-in-up w-full">
+        <h2 className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl" style={{ textWrap: 'balance' }}>
+          Por que 99% das pessoas que têm espinhas nunca conseguem resolver de verdade?
+        </h2>
+        <div className="w-full max-w-3xl">
+          <div className="relative overflow-hidden rounded-lg border-2" style={{ borderColor: '#EF4444', boxShadow: '0 4px 14px 0 rgba(239, 68, 68, 0.2)' }}>
+            <Image
+              src="https://i.imgur.com/EirUiFk.jpeg"
+              alt="Pessoa com acne"
+              width={1280}
+              height={720}
+              className="object-cover"
+              data-ai-hint="acne skin"
+            />
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
