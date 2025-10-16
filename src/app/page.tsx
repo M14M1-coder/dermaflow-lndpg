@@ -64,9 +64,14 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <h3 className="mt-12 text-2xl font-bold text-foreground/90" style={{ textWrap: 'balance' }}>
-            Você está cometendo pelo menos 2 desses erros
-          </h3>
+          <div className="mt-12 space-y-4">
+            <h3 className="text-5xl font-black tracking-tight text-foreground">
+              DERMA FLOW
+            </h3>
+            <p className="max-w-2xl mx-auto text-foreground/80" style={{ textWrap: 'balance' }}>
+              O aplicativo que cria rotinas personalizadas, recomenda os melhores produtos para sua pele e ajuda você a conquistar resultados reais e duradouros.
+            </p>
+          </div>
         </div>
       </section>
     </main>
