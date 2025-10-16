@@ -161,10 +161,6 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="mt-8 text-xs text-foreground/60">
-            (Dados obtidos em estudo clínico com 120 voluntários – Universidade
-            de Harvard, 2024)
-          </p>
         </div>
       </section>
 
