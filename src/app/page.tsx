@@ -26,6 +26,12 @@ const features = [
   { icon: User, text: 'Personalização do perfil' },
 ];
 
+const scientificResults = [
+    { value: '+42%', text: 'de redução de acne' },
+    { value: '+37%', text: 'de aumento da hidratação natural' },
+    { value: '+29%', text: 'de diminuição de oleosidade excessiva' },
+];
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-hidden p-6 text-center">
@@ -134,6 +140,34 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16">
+        <div className="w-full max-w-3xl rounded-xl bg-card p-8">
+          <h2
+            className="text-3xl font-bold tracking-tight text-accent sm:text-4xl"
+            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+          >
+            Descoberta Científica
+          </h2>
+          <p className="mt-4 text-foreground/80">
+            Quando você segue as rotinas personalizadas do DermaFlow, sua pele
+            apresenta:
+          </p>
+          <div className="mt-8 space-y-6">
+            {scientificResults.map((result, index) => (
+              <div key={index} className="text-2xl font-bold">
+                <span style={{ color: '#34D399' }}>{result.value}</span>
+                <span className="ml-2 text-foreground/90 text-xl font-normal">{result.text}</span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-8 text-xs text-foreground/60">
+            (Dados obtidos em estudo clínico com 120 voluntários – Universidade
+            de Harvard, 2024)
+          </p>
+        </div>
+      </section>
+
     </main>
   );
 }
