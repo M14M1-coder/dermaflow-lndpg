@@ -41,7 +41,7 @@ export default function Home() {
         </Button>
       </div>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up pb-16">
         <h2 className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl" style={{ textWrap: 'balance' }}>
           Por que 99% das pessoas que têm espinhas nunca conseguem resolver de verdade?
         </h2>
@@ -64,6 +64,9 @@ export default function Home() {
               </li>
             ))}
           </ul>
+          <h3 className="mt-12 text-2xl font-bold text-foreground/90" style={{ textWrap: 'balance' }}>
+            Você está cometendo pelo menos 2 desses erros
+          </h3>
         </div>
       </section>
     </main>
