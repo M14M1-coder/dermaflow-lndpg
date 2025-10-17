@@ -1,3 +1,4 @@
+
 import { Button } from '@/components/ui/button';
 import {
   CheckCircle2,
@@ -266,6 +267,12 @@ export default function Home() {
                 </ul>
             </div>
         </div>
+      </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+        <p className="text-xl italic font-semibold text-foreground/80" style={{ textWrap: 'balance' }}>
+          “Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.”
+        </p>
       </section>
 
     </main>
