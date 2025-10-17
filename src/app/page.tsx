@@ -286,7 +286,7 @@ export default function Home() {
             className="text-3xl font-bold tracking-tight sm:text-4xl"
             style={{ color: '#6EE7B7', textWrap: 'balance' }}
         >
-            O que nossos clientes estão dizendo
+            O que nossas clientes estão dizendo
         </h2>
         <div className="grid md:grid-cols-3 gap-8 w-full">
             {testimonialImages.map((src, index) => (
