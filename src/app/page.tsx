@@ -125,7 +125,7 @@ const CountdownTimer = () => {
   const seconds = timeLeft % 60;
 
   return (
-    <div className="text-6xl font-black" style={{ color: '#6EE7B7' }}>
+    <div className="text-6xl font-black text-white">
       {String(minutes).padStart(2, '0')}:{String(seconds).padStart(2, '0')}
     </div>
   );
@@ -402,7 +402,9 @@ export default function Home() {
             A oferta irá expirar em
         </h3>
         
-        <CountdownTimer />
+        <div className="bg-red-500 rounded-lg p-4">
+            <CountdownTimer />
+        </div>
 
         <div className="w-full rounded-xl bg-card p-8 shadow-2xl border border-primary/20" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 60px -15px var(--tw-shadow-color)'}}>
             <div className="flex flex-col items-center space-y-6">
@@ -436,15 +438,12 @@ export default function Home() {
                   className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
                 >
                   Obter oferta exclusiva
-                  <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-                    →
-                  </span>
                 </Button>
             </div>
         </div>
         
-        <div className="flex items-center space-x-2 pt-4" style={{color: '#FBBF24'}}>
-            <AlertTriangle className="h-5 w-5" />
+        <div className="flex items-center space-x-2 pt-4 text-white">
+            <span role="img" aria-label="warning">⚠️</span>
             <p className="font-semibold text-sm">
                 Atenção! Assim que o relógio marcar 00:00, esta oportunidade será encerrada.
             </p>
