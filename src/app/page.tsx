@@ -2,6 +2,7 @@ import { Button } from '@/components/ui/button';
 import {
   CheckCircle2,
   PlayCircle,
+  XCircle,
 } from 'lucide-react';
 import Image from 'next/image';
 import {
@@ -47,6 +48,22 @@ const scientificResults = [
   { value: '+42%', text: 'de redução de acne' },
   { value: '+37%', text: 'de aumento da hidratação natural' },
   { value: '+29%', text: 'de diminuição de oleosidade excessiva' },
+];
+
+const prosItems = [
+    { text: 'Rotinas criadas com base no seu tipo de pele' },
+    { text: 'Acompanhamento e evolução visível' },
+    { text: 'Sugestões de produtos com melhor custo-benefício' },
+    { text: 'Tecnologia baseada em IA dermatológica' },
+    { text: 'Resultados comprovados por estudos' },
+];
+
+const consItems = [
+    { text: 'Troca constante de produtos sem orientação' },
+    { text: 'Falta de consistência na rotina de cuidados' },
+    { text: 'Uso de produtos inadequados pro tipo de pele' },
+    { text: 'Falta de monitoramento dos resultados' },
+    { text: 'Confiança em dicas aleatórias da internet' },
 ];
 
 export default function Home() {
@@ -217,6 +234,40 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
+        <h2 
+            className="text-3xl font-bold tracking-tight sm:text-4xl"
+            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+        >
+            Prós e Contras — A verdade que ninguém te conta
+        </h2>
+        <div className="grid md:grid-cols-2 gap-8 w-full">
+            <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20">
+                <h3 className="text-xl font-bold mb-4 text-left">Por que o DermaFlow funciona</h3>
+                <ul className="space-y-3 text-left">
+                    {prosItems.map((item, index) => (
+                        <li key={index} className="flex items-start space-x-3">
+                            <CheckCircle2 className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#34D399' }}/>
+                            <span>{item.text}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+            <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20">
+                <h3 className="text-xl font-bold mb-4 text-left">Por que nada parece funcionar pra você</h3>
+                <ul className="space-y-3 text-left">
+                    {consItems.map((item, index) => (
+                        <li key={index} className="flex items-start space-x-3">
+                            <XCircle className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#EF4444' }}/>
+                            <span>{item.text}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </div>
+      </section>
+
     </main>
   );
 }
