@@ -121,6 +121,12 @@ export default function Home() {
               </li>
             ))}
           </ul>
+          <h3
+            className="mt-8 text-2xl font-bold tracking-tight animate-fade-in-up sm:text-3xl"
+            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+          >
+            Você está cometendo pelo menos 2 desses erros
+          </h3>
           <div className="mt-12 space-y-8">
             <div className="space-y-4">
               <h3 className="text-5xl font-black tracking-tight text-foreground">
