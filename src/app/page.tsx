@@ -51,19 +51,19 @@ const scientificResults = [
 ];
 
 const prosItems = [
-    { text: 'Rotinas criadas com base no seu tipo de pele' },
-    { text: 'Acompanhamento e evolução visível' },
-    { text: 'Sugestões de produtos com melhor custo-benefício' },
-    { text: 'Tecnologia baseada em IA dermatológica' },
-    { text: 'Resultados comprovados por estudos' },
+  { text: 'Sua pele começa a ficar visivelmente mais limpa em poucos dias' },
+  { text: 'Você finalmente entende o que realmente funciona pro seu tipo de pele' },
+  { text: 'As espinhas e manchas reduzem enquanto sua confiança aumenta' },
+  { text: 'Sua rotina de cuidados se torna simples e prazerosa' },
+  { text: 'Você recebe recomendações certeiras e vê resultados reais' },
 ];
 
 const consItems = [
-    { text: 'Troca constante de produtos sem orientação' },
-    { text: 'Falta de consistência na rotina de cuidados' },
-    { text: 'Uso de produtos inadequados pro tipo de pele' },
-    { text: 'Falta de monitoramento dos resultados' },
-    { text: 'Confiança em dicas aleatórias da internet' },
+  { text: 'Suas espinhas e manchas continuam aparecendo sem controle' },
+  { text: 'Você gasta cada vez mais com produtos que não funcionam' },
+  { text: 'A autoestima despenca ao se olhar no espelho' },
+  { text: 'O ciclo de frustração e tentativas recomeça toda semana' },
+  { text: 'Nada muda — e o tempo só piora o problema' },
 ];
 
 export default function Home() {
@@ -243,8 +243,8 @@ export default function Home() {
             Prós e Contras — A verdade que ninguém te conta
         </h2>
         <div className="grid md:grid-cols-2 gap-8 w-full">
-            <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20">
-                <h3 className="text-xl font-bold mb-4 text-left">Por que o DermaFlow funciona</h3>
+            <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                <h3 className="text-xl font-bold mb-4 text-left">O QUE VAI ACONTECER COM VOCÊ</h3>
                 <ul className="space-y-3 text-left">
                     {prosItems.map((item, index) => (
                         <li key={index} className="flex items-start space-x-3">
@@ -254,8 +254,8 @@ export default function Home() {
                     ))}
                 </ul>
             </div>
-            <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20">
-                <h3 className="text-xl font-bold mb-4 text-left">Por que nada parece funcionar pra você</h3>
+            <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20" style={{'--tw-shadow-color': 'hsl(var(--destructive) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                <h3 className="text-xl font-bold mb-4 text-left">O QUE VAI ACONTECER SE VOCÊ NÃO AGIR</h3>
                 <ul className="space-y-3 text-left">
                     {consItems.map((item, index) => (
                         <li key={index} className="flex items-start space-x-3">
