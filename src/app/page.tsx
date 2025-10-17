@@ -301,7 +301,7 @@ export default function Home() {
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
         <p className="text-xl italic font-semibold text-foreground/80" style={{ textWrap: 'balance' }}>
-          “Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.”
+          Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.
         </p>
       </section>
 
@@ -349,7 +349,7 @@ export default function Home() {
             ))}
         </div>
         <p className="text-lg font-medium text-foreground/80 max-w-4xl" style={{ textWrap: 'balance' }}>
-          “Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.”
+          Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.
         </p>
         <Button
           size="lg"
@@ -365,5 +365,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
