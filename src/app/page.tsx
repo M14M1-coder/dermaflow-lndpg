@@ -1,3 +1,4 @@
+'use client';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -7,6 +8,7 @@ import {
   PlayCircle,
   Sparkles,
   XCircle,
+  AlertTriangle,
 } from 'lucide-react';
 import Image from 'next/image';
 import {
@@ -16,6 +18,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel';
+import { useState, useEffect } from 'react';
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -97,6 +100,38 @@ const bonusItems = [
     },
 ];
 
+const offerItems = [
+    'Acesso vitalício ao DermaFlow',
+    'Acompanhamento personalizado com especialistas',
+    'Rotinas personalizadas de cuidados diários',
+    'Bônus exclusivos de alto valor',
+    'Atualizações constantes do app e conteúdos premium',
+];
+
+const CountdownTimer = () => {
+  const [timeLeft, setTimeLeft] = useState(15 * 60);
+
+  useEffect(() => {
+    if (timeLeft <= 0) return;
+
+    const intervalId = setInterval(() => {
+      setTimeLeft(timeLeft - 1);
+    }, 1000);
+
+    return () => clearInterval(intervalId);
+  }, [timeLeft]);
+
+  const minutes = Math.floor(timeLeft / 60);
+  const seconds = timeLeft % 60;
+
+  return (
+    <div className="text-6xl font-black" style={{ color: '#6EE7B7' }}>
+      {String(minutes).padStart(2, '0')}:{String(seconds).padStart(2, '0')}
+    </div>
+  );
+};
+
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-hidden p-6 text-center">
@@ -110,7 +145,7 @@ export default function Home() {
 
         <div className="w-full max-w-3xl">
           <p className="mb-4 text-sm text-foreground/80 sm:text-base">
-            🎥 Assista antes que saia do ar
+            Assista antes que saia do ar
           </p>
           <div className="group relative aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
             <div className="flex h-full w-full items-center justify-center">
@@ -332,7 +367,7 @@ export default function Home() {
             className="text-3xl font-bold tracking-tight sm:text-4xl"
             style={{ color: '#6EE7B7', textWrap: 'balance' }}
         >
-            💎 BÔNUS EXCLUSIVOS — Apenas para quem garantir o acesso hoje
+            BÔNUS EXCLUSIVOS — Apenas para quem garantir o acesso hoje
         </h2>
         <div className="grid md:grid-cols-3 gap-8 w-full text-left">
             {bonusItems.map((bonus, index) => (
@@ -360,6 +395,60 @@ export default function Home() {
             →
           </span>
         </Button>
+      </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-2xl">
+        <h3 className="text-2xl font-bold" style={{ color: '#6EE7B7' }}>
+            A oferta irá expirar em
+        </h3>
+        
+        <CountdownTimer />
+
+        <div className="w-full rounded-xl bg-card p-8 shadow-2xl border border-primary/20" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 60px -15px var(--tw-shadow-color)'}}>
+            <div className="flex flex-col items-center space-y-6">
+                <Image 
+                    src="https://i.imgur.com/cbM9qYx.jpeg"
+                    alt="DermaFlow App Offer"
+                    width={800}
+                    height={450}
+                    className="rounded-lg"
+                    data-ai-hint="skincare app interface"
+                />
+                <ul className="space-y-4 text-left w-full max-w-md pt-4">
+                    {offerItems.map((item, index) => (
+                        <li key={index} className="flex items-center space-x-3">
+                            <CheckCircle2 className="h-5 w-5 flex-shrink-0" style={{ color: '#34D399' }}/>
+                            <span className='text-foreground/90'>{item}</span>
+                        </li>
+                    ))}
+                </ul>
+                <div className="w-full text-center space-y-2 pt-4">
+                    <p className="text-xl text-foreground/70 line-through">
+                        R$297
+                    </p>
+                    <p className="text-5xl font-black text-foreground">
+                        R$79,90
+                    </p>
+                </div>
+
+                <Button
+                  size="lg"
+                  className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
+                >
+                  Obter oferta exclusiva
+                  <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
+                </Button>
+            </div>
+        </div>
+        
+        <div className="flex items-center space-x-2 pt-4" style={{color: '#FBBF24'}}>
+            <AlertTriangle className="h-5 w-5" />
+            <p className="font-semibold text-sm">
+                Atenção! Assim que o relógio marcar 00:00, esta oportunidade será encerrada.
+            </p>
+        </div>
       </section>
 
     </main>
