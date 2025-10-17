@@ -67,6 +67,12 @@ const consItems = [
   { text: 'Nada muda — e o tempo só piora o problema' },
 ];
 
+const testimonialImages = [
+    'https://i.imgur.com/pp0RX1O.png',
+    'https://i.imgur.com/s8U62Zp.png',
+    'https://i.imgur.com/IdeY3rD.png',
+];
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-hidden p-6 text-center">
@@ -273,6 +279,28 @@ export default function Home() {
         <p className="text-xl italic font-semibold text-foreground/80" style={{ textWrap: 'balance' }}>
           “Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.”
         </p>
+      </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
+        <h2 
+            className="text-3xl font-bold tracking-tight sm:text-4xl"
+            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+        >
+            O que nossos clientes estão dizendo
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8 w-full">
+            {testimonialImages.map((src, index) => (
+                <div key={index} className="rounded-lg bg-card p-2 shadow-lg border border-primary/10">
+                    <Image
+                        src={src}
+                        alt={`Depoimento de cliente ${index + 1}`}
+                        width={400}
+                        height={866}
+                        className="rounded-md"
+                    />
+                </div>
+            ))}
+        </div>
       </section>
 
     </main>
