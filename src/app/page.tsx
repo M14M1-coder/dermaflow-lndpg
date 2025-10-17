@@ -2,7 +2,10 @@
 import { Button } from '@/components/ui/button';
 import {
   CheckCircle2,
+  Gift,
+  Moon,
   PlayCircle,
+  Sparkles,
   XCircle,
 } from 'lucide-react';
 import Image from 'next/image';
@@ -71,6 +74,27 @@ const testimonialImages = [
     'https://i.imgur.com/pp0RX1O.png',
     'https://i.imgur.com/s8U62Zp.png',
     'https://i.imgur.com/IdeY3rD.png',
+];
+
+const bonusItems = [
+    {
+        icon: Gift,
+        title: 'Bônus 1 — Guia dos 7 Dias da Pele Perfeita',
+        value: '(avaliado em R$197)',
+        description: 'Um cronograma prático e detalhado mostrando o que fazer a cada dia para desintoxicar a pele e equilibrar oleosidade, espinhas e textura. Resultados visíveis em menos de uma semana.',
+    },
+    {
+        icon: Sparkles,
+        title: 'Bônus 2 — Rotina Inteligente DermaFlow',
+        value: '(avaliado em R$297)',
+        description: 'Uma rotina personalizada criada com base no seu tipo de pele e estilo de vida — simples, rápida e feita pra encaixar na correria do dia a dia. É como ter um dermatologista no bolso.',
+    },
+    {
+        icon: Moon,
+        title: 'Bônus 3 — Método Sono da Pele',
+        value: '(avaliado em R$147)',
+        description: 'Aprenda o ritual noturno que ativa o processo natural de regeneração celular enquanto você dorme. Um verdadeiro reset para sua pele durante a noite.',
+    },
 ];
 
 export default function Home() {
@@ -303,6 +327,43 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up py-16 max-w-6xl">
+        <h2 
+            className="text-3xl font-bold tracking-tight sm:text-4xl"
+            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+        >
+            💎 BÔNUS EXCLUSIVOS — Apenas para quem garantir o acesso hoje
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8 w-full text-left">
+            {bonusItems.map((bonus, index) => (
+                <div key={index} className="rounded-lg bg-card p-6 shadow-lg border border-primary/20 flex flex-col space-y-4" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                    <div className="flex items-center space-x-3">
+                      <bonus.icon className="h-8 w-8 text-primary" />
+                      <div>
+                        <h3 className="text-lg font-bold">{bonus.title}</h3>
+                        <p className="text-sm text-primary font-semibold">{bonus.value}</p>
+                      </div>
+                    </div>
+                    <p className="text-foreground/80 text-sm">{bonus.description}</p>
+                </div>
+            ))}
+        </div>
+        <p className="text-lg font-medium text-foreground/80 max-w-4xl" style={{ textWrap: 'balance' }}>
+          “Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.”
+        </p>
+        <Button
+          size="lg"
+          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+        >
+          Quero adquirir meu bônus
+          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+            →
+          </span>
+        </Button>
+      </section>
+
     </main>
   );
 }
+
+    
