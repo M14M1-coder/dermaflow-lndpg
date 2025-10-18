@@ -335,7 +335,7 @@ export default function Home() {
             className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
             style={{ textWrap: 'balance' }}
         >
-            Prós e Contras — A verdade que ninguém te conta
+            O que nossas clientes estão dizendo
         </h2>
         <div className="grid md:grid-cols-2 gap-8 w-full">
             <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
@@ -509,21 +509,21 @@ export default function Home() {
                 <Dialog key={index}>
                     <DialogTrigger asChild>
                         <Button variant="outline" className="w-full justify-between items-center text-left text-lg p-6 border-primary/20 hover:bg-primary/10 hover:text-foreground">
-                            <span className="flex items-center">
+                            <span className="flex items-center flex-1 min-w-0">
                                 <HelpCircle className='h-6 w-6 mr-4 text-primary flex-shrink-0'/>
-                                <span className="flex-1">{faq.question}</span>
+                                <span className="flex-1 whitespace-normal break-words">{faq.question}</span>
                             </span>
-                            <span className="text-primary font-bold text-2xl">+</span>
+                            <span className="text-primary font-bold text-2xl ml-4">+</span>
                         </Button>
                     </DialogTrigger>
                     <DialogContent className="sm:max-w-lg bg-gradient-to-br from-card to-background/80 backdrop-blur-sm border-primary/30 text-left">
                         <DialogHeader>
-                            <DialogTitle className="text-accent text-xl flex items-center">
-                               <HelpCircle className='h-5 w-5 mr-3'/> 
+                            <DialogTitle className="text-accent text-xl flex items-start">
+                               <HelpCircle className='h-5 w-5 mr-3 mt-1 flex-shrink-0'/> 
                                {faq.question}
                             </DialogTitle>
                         </DialogHeader>
-                        <DialogDescription className="text-foreground/80 text-base pt-4">
+                        <DialogDescription className="text-foreground/80 text-base pt-4 pl-8">
                             {faq.answer}
                         </DialogDescription>
                     </DialogContent>
