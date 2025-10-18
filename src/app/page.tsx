@@ -199,7 +199,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground"
           >
             Quero o DermaFlow
           </Button>
@@ -308,7 +308,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground"
           >
             Quero o DermaFlow
           </Button>
@@ -426,7 +426,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground"
           >
             Quero adquirir meu bônus
           </Button>
@@ -468,10 +468,10 @@ export default function Home() {
                         Por R$79,90
                     </p>
                 </div>
-                <Link href="https://pay.kiwify.com.br/p/dermaflow-checkout" className="w-full" target="_blank" rel="noopener noreferrer">
+                <Link href="https://go.perfectpay.com.br/PPU38CQ2996" className="w-full" target="_blank" rel="noopener noreferrer">
                   <Button
                     size="lg"
-                    className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
+                    className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground"
                   >
                     Obter oferta exclusiva
                   </Button>
