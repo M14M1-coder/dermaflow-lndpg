@@ -22,11 +22,13 @@ import {
 import { useState, useEffect } from 'react';
 import { Card } from '@/components/ui/card';
 import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion"
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+  DialogDescription,
+} from "@/components/ui/dialog"
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -502,21 +504,29 @@ export default function Home() {
         >
             Perguntas Frequentes
         </h2>
-        <Accordion type="single" collapsible className="w-full">
+        <div className="w-full space-y-4">
             {faqItems.map((faq, index) => (
-                 <AccordionItem value={`item-${index+1}`} key={index}>
-                    <AccordionTrigger className="text-lg font-bold text-left">
-                        <div className='flex items-center space-x-3'>
-                            <HelpCircle className='h-6 w-6 text-primary'/>
+                <Dialog key={index}>
+                    <DialogTrigger asChild>
+                        <Button variant="outline" className="w-full justify-start text-lg p-6 border-primary/20 hover:bg-primary/10 hover:text-foreground">
+                            <HelpCircle className='h-6 w-6 mr-4 text-primary'/>
                             <span>{faq.question}</span>
-                        </div>
-                    </AccordionTrigger>
-                    <AccordionContent className="text-base text-foreground/80 text-left pl-12">
-                        {faq.answer}
-                    </AccordionContent>
-                </AccordionItem>
+                        </Button>
+                    </DialogTrigger>
+                    <DialogContent className="sm:max-w-md bg-gradient-to-br from-background to-card border-primary/30">
+                        <DialogHeader>
+                            <DialogTitle className="text-accent text-xl flex items-center">
+                               <HelpCircle className='h-6 w-6 mr-3'/> 
+                               {faq.question}
+                            </DialogTitle>
+                            <DialogDescription className="text-foreground/80 text-base pt-4 text-left">
+                                {faq.answer}
+                            </DialogDescription>
+                        </DialogHeader>
+                    </DialogContent>
+                </Dialog>
             ))}
-        </Accordion>
+        </div>
       </section>
 
     </main>
