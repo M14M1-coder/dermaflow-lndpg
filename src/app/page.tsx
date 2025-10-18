@@ -84,19 +84,19 @@ const bonusItems = [
     {
         icon: Gift,
         title: 'Bônus 1 — Guia dos 7 Dias da Pele Perfeita',
-        value: '(avaliado em R$197)',
+        value: 'avaliado em R$197',
         description: 'Um cronograma prático e detalhado mostrando o que fazer a cada dia para desintoxicar a pele e equilibrar oleosidade, espinhas e textura. Resultados visíveis em menos de uma semana.',
     },
     {
         icon: Sparkles,
         title: 'Bônus 2 — Rotina Inteligente DermaFlow',
-        value: '(avaliado em R$297)',
+        value: 'avaliado em R$297',
         description: 'Uma rotina personalizada criada com base no seu tipo de pele e estilo de vida — simples, rápida e feita pra encaixar na correria do dia a dia. É como ter um dermatologista no bolso.',
     },
     {
         icon: Moon,
         title: 'Bônus 3 — Método Sono da Pele',
-        value: '(avaliado em R$147)',
+        value: 'avaliado em R$147',
         description: 'Aprenda o ritual noturno que ativa o processo natural de regeneração celular enquanto você dorme. Um verdadeiro reset para sua pele durante a noite.',
     },
 ];
@@ -175,8 +175,8 @@ export default function Home() {
           <div
             className="relative overflow-hidden rounded-lg border-2"
             style={{
-              borderColor: '#EF4444',
-              boxShadow: '0 4px 14px 0 rgba(239, 68, 68, 0.2)',
+              borderColor: 'hsl(var(--destructive))',
+              boxShadow: '0 4px 14px 0 hsl(var(--destructive) / 0.2)',
             }}
           >
             <Image
@@ -195,16 +195,15 @@ export default function Home() {
                 className="flex items-center justify-center space-x-3 text-foreground/90"
               >
                 <CheckCircle2
-                  className="h-6 w-6 flex-shrink-0"
-                  style={{ color: '#6EE7B7' }}
+                  className="h-6 w-6 flex-shrink-0 text-accent"
                 />
                 <span className="text-left">{item}</span>
               </li>
             ))}
           </ul>
           <h3
-            className="mt-8 text-2xl font-bold tracking-tight animate-fade-in-up sm:text-3xl"
-            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+            className="mt-8 text-2xl font-bold tracking-tight text-accent animate-fade-in-up sm:text-3xl"
+            style={{ textWrap: 'balance' }}
           >
             Você está cometendo pelo menos 2 desses erros
           </h3>
@@ -224,8 +223,7 @@ export default function Home() {
             </div>
             <div className="space-y-4">
               <h4
-                className="text-2xl font-bold text-center"
-                style={{ color: '#6EE7B7' }}
+                className="text-2xl font-bold text-center text-accent"
               >
                 Mais de 20 funções inteligentes que entendem exatamente o que
                 sua pele precisa
@@ -278,7 +276,7 @@ export default function Home() {
         <div className="w-full max-w-3xl rounded-xl bg-card p-8">
           <h2
             className="text-3xl font-bold tracking-tight text-accent sm:text-4xl"
-            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+            style={{ textWrap: 'balance' }}
           >
             Descoberta Científica
           </h2>
@@ -289,7 +287,7 @@ export default function Home() {
           <div className="mt-8 space-y-6">
             {scientificResults.map((result, index) => (
               <div key={index} className="text-2xl font-bold">
-                <span style={{ color: '#34D399' }}>{result.value}</span>
+                <span className="text-primary">{result.value}</span>
                 <span className="ml-2 text-foreground/90 text-xl font-normal">
                   {result.text}
                 </span>
@@ -301,8 +299,8 @@ export default function Home() {
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl"
-            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            style={{ textWrap: 'balance' }}
         >
             Prós e Contras — A verdade que ninguém te conta
         </h2>
@@ -312,7 +310,7 @@ export default function Home() {
                 <ul className="space-y-3 text-left">
                     {prosItems.map((item, index) => (
                         <li key={index} className="flex items-start space-x-3">
-                            <CheckCircle2 className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#34D399' }}/>
+                            <CheckCircle2 className="h-5 w-5 flex-shrink-0 mt-0.5 text-primary"/>
                             <span>{item.text}</span>
                         </li>
                     ))}
@@ -323,7 +321,7 @@ export default function Home() {
                 <ul className="space-y-3 text-left">
                     {consItems.map((item, index) => (
                         <li key={index} className="flex items-start space-x-3">
-                            <XCircle className="h-5 w-5 flex-shrink-0 mt-0.5" style={{ color: '#EF4444' }}/>
+                            <XCircle className="h-5 w-5 flex-shrink-0 mt-0.5 text-destructive"/>
                             <span>{item.text}</span>
                         </li>
                     ))}
@@ -340,8 +338,8 @@ export default function Home() {
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl"
-            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            style={{ textWrap: 'balance' }}
         >
             O que nossas clientes estão dizendo
         </h2>
@@ -362,8 +360,8 @@ export default function Home() {
 
       <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up py-16 max-w-6xl">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl"
-            style={{ color: '#6EE7B7', textWrap: 'balance' }}
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            style={{ textWrap: 'balance' }}
         >
             BÔNUS EXCLUSIVOS — Apenas para quem garantir o acesso hoje
         </h2>
@@ -396,7 +394,7 @@ export default function Home() {
       </section>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-2xl">
-        <h3 className="text-2xl font-bold" style={{ color: '#6EE7B7' }}>
+        <h3 className="text-2xl font-bold text-accent">
             A oferta irá expirar em
         </h3>
         
@@ -417,7 +415,7 @@ export default function Home() {
                 <ul className="space-y-4 text-left w-full max-w-md pt-4">
                     {offerItems.map((item, index) => (
                         <li key={index} className="flex items-center space-x-3">
-                            <CheckCircle2 className="h-5 w-5 flex-shrink-0" style={{ color: '#34D399' }}/>
+                            <CheckCircle2 className="h-5 w-5 flex-shrink-0 text-primary"/>
                             <span className='text-foreground/90'>{item}</span>
                         </li>
                     ))}
@@ -447,14 +445,16 @@ export default function Home() {
             </p>
         </div>
 
-        <Card className="bg-white text-black p-6 rounded-lg shadow-lg max-w-md w-full">
-            <div className="flex items-center space-x-4">
-                <ShieldCheck className="h-10 w-10 text-blue-500" />
-                <div>
-                    <h4 className="font-bold text-blue-500 text-lg">Testou, não gostou? Reembolso total.</h4>
-                    <p className="text-gray-600 text-sm">Sem burocracia, sem enrolação. Sua satisfação é a nossa prioridade.</p>
-                </div>
+        <Card className="bg-white/90 text-slate-900 p-6 rounded-lg shadow-lg max-w-md w-full border border-primary/20 shadow-primary/10">
+          <div className="flex flex-col items-center text-center space-y-4">
+            <ShieldCheck className="h-10 w-10 text-primary" />
+            <div>
+              <h4 className="font-bold text-primary text-lg">Garantia de 30 Dias Sem Risco</h4>
+              <p className="text-slate-700 text-sm mt-2" style={{textWrap: 'balance'}}>
+                Se por qualquer motivo você não ficar satisfeito com os resultados, devolvemos 100% do seu investimento. Sem perguntas, sem burocracia.
+              </p>
             </div>
+          </div>
         </Card>
       </section>
 

@@ -5,48 +5,48 @@
 @layer base {
   :root {
     /* Main Theme Colors */
-    --background: 0 0% 0%; /* Black for gradient base */
-    --foreground: 0 0% 90%; /* #E5E5E5 */
+    --background: 258 41% 5%; /* Dark blue/purple for gradient base */
+    --foreground: 258 30% 95%; /* #E5E5E5 equivalent */
     
     /* CTA Button */
-    --primary: 158 64% 52%; /* #34D399 */
-    --primary-foreground: 158 80% 10%; /* Dark green text on CTA */
+    --primary: 262 84% 60%; /* Vibrant Purple */
+    --primary-foreground: 262 80% 98%; /* Light text on CTA */
 
     /* Highlight */
-    --accent: 158 69% 67%; /* #6EE7B7 */
-    --accent-foreground: 158 60% 15%; /* Dark green for text on accent */
+    --accent: 250 80% 70%; /* Lighter blue/purple */
+    --accent-foreground: 250 60% 15%; /* Dark text on accent */
     
     /* ShadCN Defaults (Themed) */
-    --card: 0 0% 3.9%;
-    --card-foreground: 0 0% 90%;
-    --popover: 0 0% 3.9%;
-    --popover-foreground: 0 0% 90%;
-    --secondary: 0 0% 14.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --destructive: 0 62.8% 30.6%;
+    --card: 258 30% 10%;
+    --card-foreground: 258 30% 95%;
+    --popover: 258 30% 10%;
+    --popover-foreground: 258 30% 95%;
+    --secondary: 258 25% 20%;
+    --secondary-foreground: 258 30% 98%;
+    --muted: 258 25% 20%;
+    --muted-foreground: 258 25% 70%;
+    --destructive: 0 62.8% 50.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 158 30% 20%; /* Muted green for borders */
-    --input: 158 30% 20%;
-    --ring: 158 69% 67%; /* Highlight color for focus rings */
+    --border: 262 40% 30%; /* Muted purple for borders */
+    --input: 262 40% 30%;
+    --ring: 250 80% 70%; /* Highlight color for focus rings */
 
     --radius: 0.5rem;
     
     /* Chart and Sidebar variables themed for consistency */
-    --chart-1: 158 70% 50%;
-    --chart-2: 158 60% 45%;
-    --chart-3: 158 80% 55%;
-    --chart-4: 158 65% 60%;
-    --chart-5: 158 75% 55%;
-    --sidebar-background: 0 0% 5%;
-    --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 158 64% 52%;
-    --sidebar-primary-foreground: 158 80% 10%;
-    --sidebar-accent: 0 0% 15%;
-    --sidebar-accent-foreground: 0 0% 90%;
-    --sidebar-border: 158 30% 20%;
-    --sidebar-ring: 158 69% 67%;
+    --chart-1: 262 70% 50%;
+    --chart-2: 262 60% 45%;
+    --chart-3: 262 80% 55%;
+    --chart-4: 262 65% 60%;
+    --chart-5: 262 75% 55%;
+    --sidebar-background: 258 41% 7%;
+    --sidebar-foreground: 258 30% 95%;
+    --sidebar-primary: 262 84% 60%;
+    --sidebar-primary-foreground: 262 80% 98%;
+    --sidebar-accent: 258 25% 20%;
+    --sidebar-accent-foreground: 258 30% 95%;
+    --sidebar-border: 262 40% 30%;
+    --sidebar-ring: 250 80% 70%;
   }
 }
 
@@ -56,6 +56,6 @@
   }
   body {
     @apply bg-background text-foreground;
-    background-image: radial-gradient(ellipse at bottom, hsl(153, 63%, 9.6%) 0%, hsl(var(--background)) 70%);
+    background-image: radial-gradient(ellipse at bottom, hsl(250, 80%, 20%) 0%, hsl(var(--background)) 70%);
   }
 }
