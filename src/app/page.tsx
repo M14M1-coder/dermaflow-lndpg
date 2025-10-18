@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -188,7 +189,7 @@ export default function Home() {
           </div>
         </div>
 
-        <Link href="#offer-section">
+        <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
@@ -296,7 +297,7 @@ export default function Home() {
       </section>
 
       <div className="my-8">
-        <Link href="#offer-section">
+        <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
@@ -332,34 +333,32 @@ export default function Home() {
       </section>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl">
-        <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
-            style={{ textWrap: 'balance' }}
-        >
-            O que nossas clientes estão dizendo
-        </h2>
         <div className="grid md:grid-cols-2 gap-8 w-full">
-            <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
-                <h3 className="text-xl font-bold mb-4 text-left">O QUE VAI ACONTECER COM VOCÊ</h3>
-                <ul className="space-y-3 text-left">
-                    {prosItems.map((item, index) => (
-                        <li key={index} className="flex items-start space-x-3">
-                            <CheckCircle2 className="h-5 w-5 flex-shrink-0 mt-0.5 text-primary"/>
-                            <span>{item.text}</span>
-                        </li>
-                    ))}
-                </ul>
+            <div className="flex flex-col items-center text-center space-y-4">
+                <h3 className="text-xl font-bold">O QUE VAI ACONTECER COM VOCÊ</h3>
+                <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20 w-full" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                    <ul className="space-y-3 text-left">
+                        {prosItems.map((item, index) => (
+                            <li key={index} className="flex items-start space-x-3">
+                                <CheckCircle2 className="h-5 w-5 flex-shrink-0 mt-0.5 text-primary"/>
+                                <span>{item.text}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
             </div>
-            <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20" style={{'--tw-shadow-color': 'hsl(var(--destructive) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
-                <h3 className="text-xl font-bold mb-4 text-left">O QUE VAI ACONTECER SE VOCÊ NÃO AGIR</h3>
-                <ul className="space-y-3 text-left">
-                    {consItems.map((item, index) => (
-                        <li key={index} className="flex items-start space-x-3">
-                            <XCircle className="h-5 w-5 flex-shrink-0 mt-0.5 text-destructive"/>
-                            <span>{item.text}</span>
-                        </li>
-                    ))}
-                </ul>
+            <div className="flex flex-col items-center text-center space-y-4">
+                <h3 className="text-xl font-bold">O QUE VAI ACONTECER SE VOCÊ NÃO AGIR</h3>
+                <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20 w-full" style={{'--tw-shadow-color': 'hsl(var(--destructive) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                    <ul className="space-y-3 text-left">
+                        {consItems.map((item, index) => (
+                            <li key={index} className="flex items-start space-x-3">
+                                <XCircle className="h-5 w-5 flex-shrink-0 mt-0.5 text-destructive"/>
+                                <span>{item.text}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
             </div>
         </div>
       </section>
@@ -416,7 +415,7 @@ export default function Home() {
         <p className="text-lg font-medium text-foreground/80 max-w-4xl" style={{ textWrap: 'balance' }}>
           Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.
         </p>
-        <Link href="#offer-section">
+        <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
