@@ -168,7 +168,7 @@ const CountdownTimer = () => {
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-hidden p-6 text-center">
+    <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-x-hidden p-6 text-center">
       <div className="flex animate-fade-in-up flex-col items-center space-y-12">
         <h1
           className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl"
@@ -508,9 +508,12 @@ export default function Home() {
             {faqItems.map((faq, index) => (
                 <Dialog key={index}>
                     <DialogTrigger asChild>
-                        <Button variant="outline" className="w-full justify-start text-lg p-6 border-primary/20 hover:bg-primary/10 hover:text-foreground">
-                            <HelpCircle className='h-6 w-6 mr-4 text-primary'/>
-                            <span>{faq.question}</span>
+                        <Button variant="outline" className="w-full justify-between items-center text-left text-lg p-6 border-primary/20 hover:bg-primary/10 hover:text-foreground">
+                            <span className="flex items-center">
+                                <HelpCircle className='h-6 w-6 mr-4 text-primary flex-shrink-0'/>
+                                <span className="flex-1">{faq.question}</span>
+                            </span>
+                            <span className="text-primary">+</span>
                         </Button>
                     </DialogTrigger>
                     <DialogContent className="sm:max-w-md bg-gradient-to-br from-background to-card border-primary/30">
@@ -519,10 +522,10 @@ export default function Home() {
                                <HelpCircle className='h-6 w-6 mr-3'/> 
                                {faq.question}
                             </DialogTitle>
-                            <DialogDescription className="text-foreground/80 text-base pt-4 text-left">
-                                {faq.answer}
-                            </DialogDescription>
                         </DialogHeader>
+                        <DialogDescription className="text-foreground/80 text-base pt-4 text-left">
+                            {faq.answer}
+                        </DialogDescription>
                     </DialogContent>
                 </Dialog>
             ))}
