@@ -27,6 +27,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import Link from 'next/link';
 
 
 const checklistItems = [
@@ -187,12 +188,14 @@ export default function Home() {
           </div>
         </div>
 
-        <Button
-          size="lg"
-          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
-        >
-          Quero o DermaFlow →
-        </Button>
+        <Link href="#offer-section">
+          <Button
+            size="lg"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+          >
+            Quero o DermaFlow →
+          </Button>
+        </Link>
       </div>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up pb-16">
@@ -293,15 +296,17 @@ export default function Home() {
       </section>
 
       <div className="my-8">
-        <Button
-          size="lg"
-          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
-        >
-          Quero o DermaFlow
-          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-            →
-          </span>
-        </Button>
+        <Link href="#offer-section">
+          <Button
+            size="lg"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+          >
+            Quero o DermaFlow
+            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </Button>
+        </Link>
       </div>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16">
@@ -414,18 +419,20 @@ export default function Home() {
         <p className="text-lg font-medium text-foreground/80 max-w-4xl" style={{ textWrap: 'balance' }}>
           Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.
         </p>
-        <Button
-          size="lg"
-          className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
-        >
-          Quero adquirir meu bônus
-          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-            →
-          </span>
-        </Button>
+        <Link href="#offer-section">
+          <Button
+            size="lg"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+          >
+            Quero adquirir meu bônus
+            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </Button>
+        </Link>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-2xl">
+      <section id="offer-section" className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-2xl scroll-mt-20">
         <h3 className="text-2xl font-bold text-accent">
             A oferta irá expirar em
         </h3>
@@ -460,13 +467,14 @@ export default function Home() {
                         Por R$79,90
                     </p>
                 </div>
-
-                <Button
-                  size="lg"
-                  className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
-                >
-                  Obter oferta exclusiva
-                </Button>
+                <Link href="#" className="w-full">
+                  <Button
+                    size="lg"
+                    className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
+                  >
+                    Obter oferta exclusiva
+                  </Button>
+                </Link>
             </div>
         </div>
         
@@ -523,5 +531,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
