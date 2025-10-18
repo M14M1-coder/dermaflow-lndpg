@@ -145,7 +145,7 @@ export default function Home() {
 
         <div className="w-full max-w-3xl">
           <p className="mb-4 text-sm text-foreground/80 sm:text-base">
-            Assista antes que saia do ar
+            🎥 Assista antes que saia do ar
           </p>
           <div className="group relative aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
             <div className="flex h-full w-full items-center justify-center">
@@ -158,10 +158,7 @@ export default function Home() {
           size="lg"
           className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
         >
-          Quero o DermaFlow
-          <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-            →
-          </span>
+          Quero o DermaFlow →
         </Button>
       </div>
 
@@ -448,6 +445,12 @@ export default function Home() {
                 Atenção! Assim que o relógio marcar 00:00, esta oportunidade será encerrada.
             </p>
         </div>
+      </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+        <p className="text-lg font-semibold text-white" style={{ textWrap: 'balance' }}>
+          Cansado de espinhas, cravos e oleosidade excessiva? Com o DermaFlow, você transforma sua pele com soluções personalizadas e acompanhamento de especialistas, sem perder tempo com tentativas frustradas.
+        </p>
       </section>
 
     </main>
