@@ -513,17 +513,17 @@ export default function Home() {
                                 <HelpCircle className='h-6 w-6 mr-4 text-primary flex-shrink-0'/>
                                 <span className="flex-1">{faq.question}</span>
                             </span>
-                            <span className="text-primary">+</span>
+                            <span className="text-primary font-bold text-2xl">+</span>
                         </Button>
                     </DialogTrigger>
-                    <DialogContent className="sm:max-w-[425px] md:max-w-lg bg-gradient-to-br from-background to-card border-primary/30">
+                    <DialogContent className="sm:max-w-lg bg-gradient-to-br from-card to-background/80 backdrop-blur-sm border-primary/30 text-left">
                         <DialogHeader>
                             <DialogTitle className="text-accent text-xl flex items-center">
-                               <HelpCircle className='h-6 w-6 mr-3'/> 
+                               <HelpCircle className='h-5 w-5 mr-3'/> 
                                {faq.question}
                             </DialogTitle>
                         </DialogHeader>
-                        <DialogDescription className="text-foreground/80 text-base pt-4 text-left">
+                        <DialogDescription className="text-foreground/80 text-base pt-4">
                             {faq.answer}
                         </DialogDescription>
                     </DialogContent>
@@ -535,5 +535,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
