@@ -225,8 +225,8 @@ export default function Home() {
                 key={index}
                 className="flex items-center justify-center space-x-3 text-foreground/90"
               >
-                <CheckCircle2
-                  className="h-6 w-6 flex-shrink-0 text-accent"
+                <XCircle
+                  className="h-6 w-6 flex-shrink-0 text-destructive"
                 />
                 <span className="text-left">{item}</span>
               </li>
@@ -453,10 +453,10 @@ export default function Home() {
                 </ul>
                 <div className="w-full text-center space-y-2 pt-4">
                     <p className="text-xl text-foreground/70 line-through">
-                        R$297
+                        De R$297
                     </p>
                     <p className="text-5xl font-black text-foreground">
-                        R$79,90
+                        Por R$79,90
                     </p>
                 </div>
 
@@ -476,9 +476,9 @@ export default function Home() {
             </p>
         </div>
 
-        <Card className="bg-white/90 text-slate-900 p-6 rounded-lg shadow-lg max-w-md w-full border border-primary/20 shadow-primary/10">
+        <Card className="bg-white/95 text-slate-900 p-6 rounded-lg shadow-lg max-w-md w-full border border-primary/20 shadow-primary/10">
           <div className="flex flex-col items-center text-center space-y-4">
-            <ShieldCheck className="h-10 w-10 text-primary" />
+            <ShieldCheck className="h-12 w-12 text-primary" />
             <div>
               <h4 className="font-bold text-primary text-lg">Garantia de 30 Dias Sem Risco</h4>
               <p className="text-slate-700 text-sm mt-2" style={{textWrap: 'balance'}}>
@@ -505,7 +505,7 @@ export default function Home() {
         <Accordion type="single" collapsible className="w-full">
             {faqItems.map((faq, index) => (
                  <AccordionItem value={`item-${index+1}`} key={index}>
-                    <AccordionTrigger className="text-lg font-bold text-foreground">
+                    <AccordionTrigger className="text-lg font-bold text-left">
                         <div className='flex items-center space-x-3'>
                             <HelpCircle className='h-6 w-6 text-primary'/>
                             <span>{faq.question}</span>
