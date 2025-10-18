@@ -8,7 +8,7 @@ import {
   PlayCircle,
   Sparkles,
   XCircle,
-  AlertTriangle,
+  ShieldCheck,
 } from 'lucide-react';
 import Image from 'next/image';
 import {
@@ -19,6 +19,7 @@ import {
   CarouselPrevious,
 } from '@/components/ui/carousel';
 import { useState, useEffect } from 'react';
+import { Card } from '@/components/ui/card';
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -445,6 +446,16 @@ export default function Home() {
                 Atenção! Assim que o relógio marcar 00:00, esta oportunidade será encerrada.
             </p>
         </div>
+
+        <Card className="bg-white text-black p-6 rounded-lg shadow-lg max-w-md w-full">
+            <div className="flex items-center space-x-4">
+                <ShieldCheck className="h-10 w-10 text-blue-500" />
+                <div>
+                    <h4 className="font-bold text-blue-500 text-lg">Testou, não gostou? Reembolso total.</h4>
+                    <p className="text-gray-600 text-sm">Sem burocracia, sem enrolação. Sua satisfação é a nossa prioridade.</p>
+                </div>
+            </div>
+        </Card>
       </section>
 
       <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
