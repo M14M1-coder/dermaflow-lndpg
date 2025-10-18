@@ -121,23 +121,23 @@ const offerItems = [
 const faqItems = [
     {
         question: 'O Derma Flow funciona para todos os tipos de pele?',
-        answer: 'Sim! O Derma Flow foi desenvolvido para se adaptar a você. Assim que você cria seu perfil, o app analisa suas respostas e recomenda rotinas e produtos personalizados de acordo com o seu tipo de pele — seja oleosa, seca, mista ou sensível.'
+        answer: 'Sim! O Derma Flow se adapta ao seu tipo de pele, recomendando rotinas e produtos personalizados para oleosa, seca, mista ou sensível.'
     },
     {
         question: 'Preciso ter conhecimento em skincare para usar o aplicativo?',
-        answer: 'De forma alguma! O Derma Flow foi feito justamente para quem quer cuidar da pele, mas não sabe por onde começar. O app te guia passo a passo, mostrando o que usar, quando usar e como cuidar da pele de forma correta e prática.'
+        answer: 'Não! O Derma Flow guia você passo a passo, mostrando o que usar e como cuidar da pele de forma prática.'
     },
     {
         question: 'O Derma Flow substitui a consulta com dermatologista?',
-        answer: 'Sim! O Derma Flow substitui a consulta tradicional ao oferecer recomendações personalizadas e suporte de especialistas diretamente no app. Você terá acesso a orientação profissional, acompanhamento de rotinas e respostas para todas as suas dúvidas, garantindo cuidados eficazes sem precisar sair de casa.'
+        answer: 'Sim! O Derma Flow substitui a consulta tradicional, oferecendo recomendações personalizadas e suporte de especialistas diretamente no app, garantindo cuidados eficazes sem sair de casa.'
     },
     {
         question: 'O acesso ao aplicativo é vitalício mesmo?',
-        answer: 'Sim! Ao adquirir o Derma Flow, você garante acesso vitalício, incluindo todas as futuras atualizações e novas ferramentas lançadas no app. É um investimento único que vai acompanhar sua pele por muito tempo.'
+        answer: 'Sim! Você garante acesso vitalício, incluindo todas as futuras atualizações e novas ferramentas lançadas no app.'
     },
     {
         question: 'Como funciona a garantia de 30 dias?',
-        answer: 'É simples: você tem 30 dias para testar o Derma Flow. Se por qualquer motivo sentir que o app não atendeu suas expectativas, devolvemos 100% do seu investimento sem burocracia. Queremos que você fique completamente satisfeito.'
+        answer: 'Você tem 30 dias para testar o Derma Flow. Se não ficar satisfeito, devolvemos 100% do seu investimento, sem burocracia.'
     }
 ];
 
