@@ -88,10 +88,6 @@ export default {
             height: '0',
           },
         },
-        'breathing': {
-          '0%, 100%': { transform: 'scale(1)' },
-          '50%': { transform: 'scale(1.05)' },
-        },
         'fade-in-up': {
           '0%': {
             opacity: '0',
@@ -106,7 +102,6 @@ export default {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'breathing': 'breathing 8s ease-in-out infinite',
         'fade-in-up': 'fade-in-up 1s ease-out forwards'
       },
     },

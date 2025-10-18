@@ -192,7 +192,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero o DermaFlow
           </Button>
@@ -301,7 +301,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero o DermaFlow
           </Button>
@@ -419,7 +419,7 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero adquirir meu bônus
           </Button>
