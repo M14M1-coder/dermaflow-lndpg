@@ -122,7 +122,7 @@ const offerItems = [
 const faqItems = [
     {
         question: 'O Derma Flow funciona para todos os tipos de pele?',
-        answer: 'Sim! O Derma Flow se adapta ao seu tipo de pele, recomendando rotinas e produtos personalizados para oleosa, seca, mista ou sensível.'
+        answer: 'O Derma Flow se adapta ao seu tipo de pele, recomendando rotinas e produtos personalizados para oleosa, seca, mista ou sensível.'
     },
     {
         question: 'Preciso ter conhecimento em skincare para usar o aplicativo?',
