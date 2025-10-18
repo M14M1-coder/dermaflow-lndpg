@@ -22,13 +22,12 @@ import {
 import { useState, useEffect } from 'react';
 import { Card } from '@/components/ui/card';
 import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogTrigger,
-  DialogDescription,
-} from "@/components/ui/dialog"
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -504,34 +503,25 @@ export default function Home() {
         >
             Perguntas Frequentes
         </h2>
-        <div className="w-full space-y-4">
-            {faqItems.map((faq, index) => (
-                <Dialog key={index}>
-                    <DialogTrigger asChild>
-                        <Button variant="outline" className="w-full justify-between items-center text-left text-lg p-6 border-primary/20 hover:bg-primary/10 hover:text-foreground">
-                            <span className="flex items-center flex-1 min-w-0">
-                                <HelpCircle className='h-6 w-6 mr-4 text-primary flex-shrink-0'/>
-                                <span className="flex-1 whitespace-normal break-words">{faq.question}</span>
-                            </span>
-                            <span className="text-primary font-bold text-2xl ml-4">+</span>
-                        </Button>
-                    </DialogTrigger>
-                    <DialogContent className="sm:max-w-lg bg-gradient-to-br from-card to-background/80 backdrop-blur-sm border-primary/30 text-left">
-                        <DialogHeader>
-                            <DialogTitle className="text-accent text-xl flex items-start">
-                               <HelpCircle className='h-5 w-5 mr-3 mt-1 flex-shrink-0'/> 
-                               {faq.question}
-                            </DialogTitle>
-                        </DialogHeader>
-                        <DialogDescription className="text-foreground/80 text-base pt-4 pl-8">
-                            {faq.answer}
-                        </DialogDescription>
-                    </DialogContent>
-                </Dialog>
-            ))}
-        </div>
+        <Accordion type="single" collapsible className="w-full space-y-4">
+          {faqItems.map((faq, index) => (
+            <AccordionItem value={`item-${index + 1}`} key={index} className="bg-card border-primary/20 rounded-lg shadow-lg">
+              <AccordionTrigger className="text-left font-bold hover:no-underline p-6">
+                <span className="flex items-center">
+                  <HelpCircle className='h-6 w-6 mr-4 text-primary flex-shrink-0'/>
+                  {faq.question}
+                </span>
+              </AccordionTrigger>
+              <AccordionContent className="p-6 pt-0 text-left text-foreground/80">
+                {faq.answer}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
       </section>
 
     </main>
   );
 }
+
+    
