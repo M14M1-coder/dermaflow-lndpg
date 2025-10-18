@@ -9,6 +9,7 @@ import {
   Sparkles,
   XCircle,
   ShieldCheck,
+  HelpCircle,
 } from 'lucide-react';
 import Image from 'next/image';
 import {
@@ -20,6 +21,12 @@ import {
 } from '@/components/ui/carousel';
 import { useState, useEffect } from 'react';
 import { Card } from '@/components/ui/card';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 
 const checklistItems = [
   'Acreditar que o problema está apenas na superfície.',
@@ -108,6 +115,30 @@ const offerItems = [
     'Bônus exclusivos de alto valor',
     'Atualizações constantes do app e conteúdos premium',
 ];
+
+const faqItems = [
+    {
+        question: 'O Derma Flow funciona para todos os tipos de pele?',
+        answer: 'Sim! O Derma Flow foi desenvolvido para se adaptar a você. Assim que você cria seu perfil, o app analisa suas respostas e recomenda rotinas e produtos personalizados de acordo com o seu tipo de pele — seja oleosa, seca, mista ou sensível.'
+    },
+    {
+        question: 'Preciso ter conhecimento em skincare para usar o aplicativo?',
+        answer: 'De forma alguma! O Derma Flow foi feito justamente para quem quer cuidar da pele, mas não sabe por onde começar. O app te guia passo a passo, mostrando o que usar, quando usar e como cuidar da pele de forma correta e prática.'
+    },
+    {
+        question: 'O Derma Flow substitui a consulta com dermatologista?',
+        answer: 'Sim! O Derma Flow substitui a consulta tradicional ao oferecer recomendações personalizadas e suporte de especialistas diretamente no app. Você terá acesso a orientação profissional, acompanhamento de rotinas e respostas para todas as suas dúvidas, garantindo cuidados eficazes sem precisar sair de casa.'
+    },
+    {
+        question: 'O acesso ao aplicativo é vitalício mesmo?',
+        answer: 'Sim! Ao adquirir o Derma Flow, você garante acesso vitalício, incluindo todas as futuras atualizações e novas ferramentas lançadas no app. É um investimento único que vai acompanhar sua pele por muito tempo.'
+    },
+    {
+        question: 'Como funciona a garantia de 30 dias?',
+        answer: 'É simples: você tem 30 dias para testar o Derma Flow. Se por qualquer motivo sentir que o app não atendeu suas expectativas, devolvemos 100% do seu investimento sem burocracia. Queremos que você fique completamente satisfeito.'
+    }
+];
+
 
 const CountdownTimer = () => {
   const [timeLeft, setTimeLeft] = useState(15 * 60);
@@ -462,6 +493,30 @@ export default function Home() {
         <p className="text-lg font-semibold text-white" style={{ textWrap: 'balance' }}>
           Cansado de espinhas, cravos e oleosidade excessiva? Com o DermaFlow, você transforma sua pele com soluções personalizadas e acompanhamento de especialistas, sem perder tempo com tentativas frustradas.
         </p>
+      </section>
+
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+        <h2 
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            style={{ textWrap: 'balance' }}
+        >
+            Perguntas Frequentes
+        </h2>
+        <Accordion type="single" collapsible className="w-full">
+            {faqItems.map((faq, index) => (
+                 <AccordionItem value={`item-${index+1}`} key={index}>
+                    <AccordionTrigger className="text-lg font-bold text-foreground">
+                        <div className='flex items-center space-x-3'>
+                            <HelpCircle className='h-6 w-6 text-primary'/>
+                            <span>{faq.question}</span>
+                        </div>
+                    </AccordionTrigger>
+                    <AccordionContent className="text-base text-foreground/80 text-left pl-12">
+                        {faq.answer}
+                    </AccordionContent>
+                </AccordionItem>
+            ))}
+        </Accordion>
       </section>
 
     </main>
