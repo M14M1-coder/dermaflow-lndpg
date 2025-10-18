@@ -178,14 +178,21 @@ export default function Home() {
           Se olhar no espelho virou um pesadelo, você precisa ver isso agora.
         </h1>
 
-        <div className="w-full max-w-3xl">
+        <div className="w-full max-w-4xl">
           <p className="mb-4 text-sm text-foreground/80 sm:text-base text-center">
             🎥 Assista antes que saia do ar
           </p>
-          <div className="group relative aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
-            <div className="flex h-full w-full items-center justify-center">
-              <PlayCircle className="h-20 w-20 text-primary/50 transition-all duration-300 group-hover:scale-110 group-hover:text-primary" />
-            </div>
+          <div className="relative aspect-video w-full">
+            <iframe
+              src="https://player.vimeo.com/video/1128509785?autoplay=0&title=0&byline=0&portrait=0"
+              width="100%"
+              height="100%"
+              frameBorder="0"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowFullScreen
+              className="absolute top-0 left-0 w-full h-full"
+              style={{ borderRadius: '12px', boxShadow: '0 0 20px rgba(90, 60, 200, 0.2)' }}
+            ></iframe>
           </div>
         </div>
 
