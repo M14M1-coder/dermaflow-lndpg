@@ -468,7 +468,7 @@ export default function Home() {
                         Por R$79,90
                     </p>
                 </div>
-                <Link href="" className="w-full">
+                <Link href="https://pay.kiwify.com.br/p/dermaflow-checkout" className="w-full" target="_blank" rel="noopener noreferrer">
                   <Button
                     size="lg"
                     className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
