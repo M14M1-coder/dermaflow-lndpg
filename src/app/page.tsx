@@ -169,17 +169,17 @@ const CountdownTimer = () => {
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center space-y-24 overflow-x-hidden p-6 text-center">
-      <div className="flex animate-fade-in-up flex-col items-center space-y-12">
+    <main className="flex min-h-screen flex-col items-center justify-center overflow-x-hidden p-6">
+      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up py-12">
         <h1
-          className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl"
+          className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl text-center"
           style={{ textWrap: 'balance' }}
         >
           Se olhar no espelho virou um pesadelo, você precisa ver isso agora.
         </h1>
 
         <div className="w-full max-w-3xl">
-          <p className="mb-4 text-sm text-foreground/80 sm:text-base">
+          <p className="mb-4 text-sm text-foreground/80 sm:text-base text-center">
             🎥 Assista antes que saia do ar
           </p>
           <div className="group relative aspect-video w-full cursor-pointer overflow-hidden rounded-xl border border-primary/20 bg-black/50 shadow-2xl shadow-primary/10 transition-all duration-300 hover:border-primary/50 hover:shadow-primary/20">
@@ -192,16 +192,16 @@ export default function Home() {
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero o DermaFlow
           </Button>
         </Link>
-      </div>
+      </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-12">
         <h2
-          className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
+          className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl text-center"
           style={{ textWrap: 'balance' }}
         >
           Por que 99% das pessoas que têm espinhas nunca conseguem resolver de
@@ -238,13 +238,13 @@ export default function Home() {
             ))}
           </ul>
           <h3
-            className="mt-8 text-2xl font-bold tracking-tight text-accent animate-fade-in-up sm:text-3xl"
+            className="mt-8 text-2xl font-bold tracking-tight text-accent animate-fade-in-up sm:text-3xl text-center"
             style={{ textWrap: 'balance' }}
           >
             Você está cometendo pelo menos 2 desses erros
           </h3>
           <div className="mt-12 space-y-8">
-            <div className="space-y-4">
+            <div className="space-y-4 text-center">
               <h3 className="text-5xl font-black tracking-tight text-foreground">
                 DERMA FLOW
               </h3>
@@ -260,6 +260,7 @@ export default function Home() {
             <div className="space-y-4">
               <h4
                 className="text-2xl font-bold text-center text-accent"
+                style={{ textWrap: 'balance' }}
               >
                 Mais de 20 funções inteligentes que entendem exatamente o que
                 sua pele precisa
@@ -296,19 +297,19 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="my-8">
+      <div className="my-12 flex justify-center">
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero o DermaFlow
           </Button>
         </Link>
       </div>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
-        <div className="w-full max-w-3xl rounded-xl bg-card p-8">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-12">
+        <div className="w-full max-w-3xl rounded-xl bg-card p-8 text-center">
           <h2
             className="text-3xl font-bold tracking-tight text-accent sm:text-4xl"
             style={{ textWrap: 'balance' }}
@@ -332,11 +333,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl py-12">
         <div className="grid md:grid-cols-2 gap-8 w-full">
             <div className="flex flex-col items-center text-center space-y-4">
                 <h3 className="text-xl font-bold">O QUE VAI ACONTECER COM VOCÊ</h3>
-                <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20 w-full" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                <div className="rounded-lg bg-card p-6 shadow-lg border border-primary/20 w-full h-full" style={{'--tw-shadow-color': 'hsl(var(--primary) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
                     <ul className="space-y-3 text-left">
                         {prosItems.map((item, index) => (
                             <li key={index} className="flex items-start space-x-3">
@@ -349,7 +350,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col items-center text-center space-y-4">
                 <h3 className="text-xl font-bold">O QUE VAI ACONTECER SE VOCÊ NÃO AGIR</h3>
-                <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20 w-full" style={{'--tw-shadow-color': 'hsl(var(--destructive) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
+                <div className="rounded-lg bg-card p-6 shadow-lg border border-destructive/20 w-full h-full" style={{'--tw-shadow-color': 'hsl(var(--destructive) / 0.1)', boxShadow: '0 0 40px -10px var(--tw-shadow-color)'}}>
                     <ul className="space-y-3 text-left">
                         {consItems.map((item, index) => (
                             <li key={index} className="flex items-start space-x-3">
@@ -363,15 +364,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
-        <p className="text-xl italic font-semibold text-foreground/80" style={{ textWrap: 'balance' }}>
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl py-12">
+        <p className="text-xl italic font-semibold text-foreground/80 text-center" style={{ textWrap: 'balance' }}>
           Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.
         </p>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl py-12">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent text-center"
             style={{ textWrap: 'balance' }}
         >
             O que nossas clientes estão dizendo
@@ -391,9 +392,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up max-w-6xl py-12">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent text-center"
             style={{ textWrap: 'balance' }}
         >
             BÔNUS EXCLUSIVOS — Apenas para quem garantir o acesso hoje
@@ -412,21 +413,21 @@ export default function Home() {
                 </div>
             ))}
         </div>
-        <p className="text-lg font-medium text-foreground/80 max-w-4xl" style={{ textWrap: 'balance' }}>
+        <p className="text-lg font-medium text-foreground/80 max-w-4xl text-center" style={{ textWrap: 'balance' }}>
           Esses bônus foram criados para acelerar seus resultados e te colocar anos à frente de quem ainda está tentando descobrir o que funciona.
         </p>
         <Link href="#offer-section" scroll={true}>
           <Button
             size="lg"
-            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
+            className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-breathing hover:animate-none hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero adquirir meu bônus
           </Button>
         </Link>
       </section>
 
-      <section id="offer-section" className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-2xl scroll-mt-20">
-        <h3 className="text-2xl font-bold text-accent">
+      <section id="offer-section" className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-2xl scroll-mt-20 py-12">
+        <h3 className="text-2xl font-bold text-accent text-center">
             A oferta irá expirar em
         </h3>
         
@@ -460,7 +461,7 @@ export default function Home() {
                         Por R$79,90
                     </p>
                 </div>
-                <Link href="#" className="w-full">
+                <Link href="" className="w-full">
                   <Button
                     size="lg"
                     className="w-full group h-auto rounded-lg px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_0px_hsl(var(--primary))]"
@@ -473,7 +474,7 @@ export default function Home() {
         
         <div className="flex items-center space-x-2 pt-4 text-white">
             <span role="img" aria-label="warning">⚠️</span>
-            <p className="font-semibold text-sm">
+            <p className="font-semibold text-sm text-center">
                 Atenção! Assim que o relógio marcar 00:00, esta oportunidade será encerrada.
             </p>
         </div>
@@ -491,15 +492,15 @@ export default function Home() {
         </Card>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
-        <p className="text-lg font-semibold text-white" style={{ textWrap: 'balance' }}>
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl py-12">
+        <p className="text-lg font-semibold text-white text-center" style={{ textWrap: 'balance' }}>
           Cansado de espinhas, cravos e oleosidade excessiva? Com o DermaFlow, você transforma sua pele com soluções personalizadas e acompanhamento de especialistas, sem perder tempo com tentativas frustradas.
         </p>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl py-12">
         <h2 
-            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
+            className="text-3xl font-bold tracking-tight sm:text-4xl text-accent text-center"
             style={{ textWrap: 'balance' }}
         >
             Perguntas Frequentes
