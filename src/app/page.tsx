@@ -168,7 +168,7 @@ const CountdownTimer = () => {
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center space-y-16 overflow-x-hidden p-6 text-center">
+    <main className="flex min-h-screen flex-col items-center justify-center space-y-24 overflow-x-hidden p-6 text-center">
       <div className="flex animate-fade-in-up flex-col items-center space-y-12">
         <h1
           className="max-w-4xl text-4xl font-black tracking-tight text-foreground sm:text-5xl lg:text-6xl"
@@ -193,12 +193,12 @@ export default function Home() {
             size="lg"
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
-            Quero o DermaFlow →
+            Quero o DermaFlow
           </Button>
         </Link>
       </div>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up pb-16">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
         <h2
           className="max-w-3xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           style={{ textWrap: 'balance' }}
@@ -302,14 +302,11 @@ export default function Home() {
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero o DermaFlow
-            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-              →
-            </span>
           </Button>
         </Link>
       </div>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up">
         <div className="w-full max-w-3xl rounded-xl bg-card p-8">
           <h2
             className="text-3xl font-bold tracking-tight text-accent sm:text-4xl"
@@ -334,7 +331,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl">
         <h2 
             className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
             style={{ textWrap: 'balance' }}
@@ -367,13 +364,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
         <p className="text-xl italic font-semibold text-foreground/80" style={{ textWrap: 'balance' }}>
           Se você continuar repetindo os mesmos erros, sua pele vai continuar pedindo socorro, e cada dia que passa será mais difícil reverter os danos, ignorar o cuidado certo é como dar um passo atrás todos os dias, sua pele reflete suas escolhas — e ainda dá tempo de mudar isso.
         </p>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-6xl">
         <h2 
             className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
             style={{ textWrap: 'balance' }}
@@ -395,7 +392,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up py-16 max-w-6xl">
+      <section className="flex w-full flex-col items-center space-y-12 animate-fade-in-up max-w-6xl">
         <h2 
             className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
             style={{ textWrap: 'balance' }}
@@ -425,14 +422,11 @@ export default function Home() {
             className="group h-auto rounded-full px-10 py-5 text-lg font-bold text-primary-foreground transition-all duration-300 animate-pulse-glow hover:animate-none hover:scale-105 hover:shadow-[0_0_30px_0px_hsl(var(--primary))]"
           >
             Quero adquirir meu bônus
-            <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">
-              →
-            </span>
           </Button>
         </Link>
       </section>
 
-      <section id="offer-section" className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-2xl scroll-mt-20">
+      <section id="offer-section" className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-2xl scroll-mt-20">
         <h3 className="text-2xl font-bold text-accent">
             A oferta irá expirar em
         </h3>
@@ -498,13 +492,13 @@ export default function Home() {
         </Card>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
         <p className="text-lg font-semibold text-white" style={{ textWrap: 'balance' }}>
           Cansado de espinhas, cravos e oleosidade excessiva? Com o DermaFlow, você transforma sua pele com soluções personalizadas e acompanhamento de especialistas, sem perder tempo com tentativas frustradas.
         </p>
       </section>
 
-      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up py-16 max-w-4xl">
+      <section className="flex w-full flex-col items-center space-y-8 animate-fade-in-up max-w-4xl">
         <h2 
             className="text-3xl font-bold tracking-tight sm:text-4xl text-accent"
             style={{ textWrap: 'balance' }}
@@ -531,3 +525,4 @@ export default function Home() {
     </main>
   );
 }
+    
