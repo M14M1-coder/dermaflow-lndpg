@@ -516,7 +516,7 @@ export default function Home() {
                             <span className="text-primary">+</span>
                         </Button>
                     </DialogTrigger>
-                    <DialogContent className="sm:max-w-md bg-gradient-to-br from-background to-card border-primary/30">
+                    <DialogContent className="sm:max-w-[425px] md:max-w-lg bg-gradient-to-br from-background to-card border-primary/30">
                         <DialogHeader>
                             <DialogTitle className="text-accent text-xl flex items-center">
                                <HelpCircle className='h-6 w-6 mr-3'/> 
@@ -535,3 +535,5 @@ export default function Home() {
     </main>
   );
 }
+
+    
